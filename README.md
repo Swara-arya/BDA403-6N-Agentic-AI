@@ -1,143 +1,209 @@
-# Lab 2: NVIDIA Nemotron Lightning API Integration
+# BDA403-6N – Agentic AI
+## Laboratory Experiments – Introduction to AI Agents and Large Language Models
 
-## Project Title
-**LearnMate – Academic Study Assistant using NVIDIA Nemotron Lightning**
+**Course:** B.Sc. Data Science  
+**Subject Code:** BDA403-6N  
+**Subject:** Agentic AI
 
-## 1. Objective
-The objective of this laboratory experiment is to develop an AI-powered academic study assistant using Python and the NVIDIA API. The application uses a Large Language Model (LLM) to answer academic questions, explain technical concepts and support students in their learning activities.
+---
 
-## 2. Technologies Used
-- Python 3
+## Project Overview
+
+This repository contains the practical implementations of two laboratory experiments focused on Artificial Intelligence Agents and Large Language Models (LLMs).
+
+The experiments explore the development of customized AI assistants, prompt engineering, API integration, conversational memory and the practical application of LLMs using Python.
+
+The project consists of two independent laboratory experiments:
+
+1. **Lab 1 – Building a Custom GPT Assistant with a Persona and Instructions**
+2. **Lab 2 – OpenAI-Compatible API Integration with Python using NVIDIA Nemotron Lightning**
+
+## Laboratory Experiments
+
+### Lab 1: Custom GPT Assistant – LearnMate
+
+**Objective:**
+
+To create a customized AI assistant with a defined persona, objectives, instructions and response guidelines for an academic application.
+
+**Assistant Name:** LearnMate – Academic Study Assistant
+
+**Description:**
+
+LearnMate is a customized academic assistant designed to support university students in their learning and examination preparation.
+
+**Key Features:**
+- Explains academic concepts in simple language.
+- Prepares concise examination notes.
+- Generates multiple-choice questions.
+- Creates personalized study timetables.
+- Explains technical concepts with examples.
+- Follows defined persona and response instructions.
+
+**Implementation Activities:**
+- Defined the assistant's persona and objectives.
+- Created customized instructions and constraints.
+- Tested the assistant using different prompts.
+- Evaluated generated responses.
+- Refined instructions to improve response quality.
+- Documented observations and learning outcomes.
+
+**Folder:** `Lab_1_Custom_GPT/`
+
+### Lab 2: NVIDIA Nemotron Lightning API Integration
+
+**Objective:**
+
+To develop an AI-powered academic assistant using Python and the NVIDIA API for chat completions.
+
+**Project Name:** LearnMate – Academic Study Assistant
+
+**Model:** NVIDIA Nemotron 3.5 Lightning 30B A3B
+
+**Description:**
+
+This experiment integrates an NVIDIA-hosted Large Language Model into a Python application using the OpenAI-compatible API interface.
+
+**Key Features:**
+- NVIDIA API integration.
+- Secure API credential management using environment variables.
+- Single-turn conversations.
+- Multi-turn conversations.
+- Conversational history management.
+- Basic exception handling.
+- Testing with different academic queries.
+
+**Technologies Used:**
+- Python
 - NVIDIA API
-- NVIDIA Nemotron 3.5 Lightning 30B A3B
+- NVIDIA Nemotron Lightning
 - OpenAI Python SDK
+- python-dotenv
 - Jupyter Notebook
-- python-dotenv
 - Visual Studio Code
-- Git and GitHub
 
-## 3. Project Description
-LearnMate is an AI-based academic assistant designed to help university students with their studies.
+**Folder:** `Lab_2_NVIDIA_API/`
 
-It uses NVIDIA Nemotron Lightning through the NVIDIA API to generate responses to user queries.
+---
 
-The assistant provides:
-- Simple explanations of academic concepts.
-- Examination-oriented notes.
-- Practice questions and MCQs.
-- Study plans and timetables.
-- Step-by-step explanations of technical topics.
-
-## 4. Implementation
-
-The project was implemented using Python in a Jupyter Notebook within Visual Studio Code.
-
-### Step 1: Library Installation
-The required Python libraries were installed:
-- openai
-- python-dotenv
-- jupyter
-- ipykernel
-
-### Step 2: API Configuration
-An NVIDIA API key was generated and stored securely in a `.env` file.
-
-The python-dotenv library was used to load the API key without hardcoding credentials in the notebook.
-
-### Step 3: Model Configuration
-The NVIDIA Nemotron Lightning model was configured using the OpenAI-compatible API interface.
-
-**Model ID:** `nvidia/nemotron-3.5-lightning-30b-a3b`
-
-**API Endpoint:** `https://integrate.api.nvidia.com/v1`
-
-### Step 4: Response Generation
-A response-generation function was implemented to send messages to the model and retrieve generated answers.
-
-### Step 5: Single-Turn Conversation
-The assistant was tested with individual user queries and generated responses.
-
-### Step 6: Multi-Turn Conversation
-Conversation history was maintained using a Python list containing system, user and assistant messages.
-
-This allowed the assistant to refer to earlier messages during the same conversation session.
-
-### Step 7: Exception Handling
-Basic exception handling was incorporated to manage API-related errors and prevent unexpected application termination.
-
-### Step 8: Testing
-The assistant was tested using different academic queries related to Artificial Intelligence, Machine Learning, Python programming and study planning.
-
-## 5. Project Structure
+## Repository Structure
 
 ```text
-Lab_2_NVIDIA_API/
+BDA403-6N-Agentic-AI/
 │
-├── Screenshots/
+├── Lab_1_Custom_GPT/
+│   │
+│   ├── Screenshots/
+│   ├── GPT_Instructions.md
+│   ├── Test_Prompts.md
+│   └── Observations.md
 │
-├── LearnMate.ipynb
-├── README.md
-├── Observations.md
-├── requirements.txt
-├── .env
-├── .env.example
-└── .gitignore
+├── Lab_2_NVIDIA_API/
+│   │
+│   ├── Screenshots/
+│   ├── LearnMate.ipynb
+│   ├── README.md
+│   ├── Observations.md
+│   ├── requirements.txt
+│   ├── .env.example
+│   └── .gitignore
+│
+└── README.md
 ```
 
-**Note:** The `.env` file contains the private API key and must not be uploaded to GitHub.
+**Note:** The actual `.env` file containing the NVIDIA API key is excluded from the repository for security.
 
-## 6. Execution Procedure
+---
 
-1. Clone or download the GitHub repository.
-2. Open the project in Visual Studio Code.
-3. Install the required dependencies:
+## Installation and Execution
+
+### Prerequisites
+
+- Python 3.x
+- Visual Studio Code
+- Jupyter Notebook extension
+- Git
+- NVIDIA API account and API key
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Swara-arya/BDA403-6N-Agentic-AI.git
+```
+
+### Step 2: Open the Project
+
+Open the cloned repository in Visual Studio Code.
+
+### Step 3: Install Dependencies
+
+Navigate to the Lab 2 directory:
+
+```bash
+cd Lab_2_NVIDIA_API
+```
+
+Install the required packages:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Create a `.env` file inside the `Lab_2_NVIDIA_API` directory.
-5. Add the NVIDIA API key:
+### Step 4: Configure API Credentials
+
+Create a `.env` file inside `Lab_2_NVIDIA_API/` and add:
 
 ```env
 NVIDIA_API_KEY=your_nvidia_api_key
 ```
 
-6. Open `LearnMate.ipynb`.
-7. Select the appropriate Python kernel.
-8. Execute the notebook cells in sequence.
-9. Enter academic queries and observe the generated responses.
+Never upload your actual API key to GitHub.
 
-## 7. Results
+### Step 5: Run the Notebook
 
-The implementation successfully connected Python with the NVIDIA Nemotron Lightning API.
+1. Open `LearnMate.ipynb` in Visual Studio Code.
+2. Select the appropriate Python kernel.
+3. Execute the notebook cells sequentially.
+4. Test the assistant using different academic queries.
 
-The notebook executed all nine cells successfully and generated responses for the tested academic queries.
+---
 
-Single-turn and multi-turn conversations were implemented, with conversation history maintained during the session.
+## Key Learning Outcomes
 
-## 8. Learning Outcomes
+Through these laboratory experiments, I gained practical experience in:
 
-Through this experiment, I learned:
+- Understanding customized AI assistants and their applications.
+- Designing personas, objectives and system instructions.
+- Practising prompt engineering.
+- Understanding Large Language Models.
+- Integrating external LLM APIs with Python.
+- Managing API credentials securely.
+- Implementing single-turn and multi-turn conversations.
+- Maintaining conversational context.
+- Handling API-related exceptions.
+- Testing, evaluating and documenting AI applications.
+- Using Git and GitHub for project management and version control.
 
-- How to integrate an external LLM API with Python.
-- How to configure API credentials securely using environment variables.
-- How to use the OpenAI-compatible SDK with NVIDIA endpoints.
-- How to implement single-turn and multi-turn conversations.
-- How conversational history provides contextual responses.
-- How to implement basic exception handling.
-- How to test and document an AI-powered application.
+## Conclusion
 
-## 9. Conclusion
+These experiments provided hands-on experience in designing and implementing AI-powered conversational applications.
 
-This experiment provided practical experience in integrating Large Language Models with Python applications using the NVIDIA API.
+Lab 1 demonstrated how customized instructions and prompt engineering can shape an AI assistant's behaviour, while Lab 2 demonstrated how an external Large Language Model can be integrated into a Python application using the NVIDIA API.
 
-The LearnMate assistant demonstrates how an LLM can be used to develop an academic support application capable of answering student queries and maintaining conversational context.
+Together, these experiments strengthened my practical understanding of AI agents, LLM integration, conversational AI and application development.
 
-The project strengthened my understanding of API integration, prompt engineering, conversational AI and secure credential management.
+---
 
-## 10. References
+## References
 
-- NVIDIA API Catalog: https://build.nvidia.com/
-- NVIDIA Nemotron Lightning API Reference: https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/apireference
-- OpenAI Python SDK: https://github.com/openai/openai-python
+- [NVIDIA API Catalog](https://build.nvidia.com/)
+- [NVIDIA Nemotron Documentation](https://build.nvidia.com/nvidia)
+- [OpenAI Python SDK](https://github.com/openai/openai-python)
+- [Python Documentation](https://docs.python.org/3/)
+
+---
+
+**Repository:** [BDA403-6N-Agentic-AI](https://github.com/Swara-arya/BDA403-6N-Agentic-AI)
+
+**Subject:** BDA403-6N – Agentic AI  
+**Programme:** B.Sc. Data Science
